@@ -1,0 +1,60 @@
+/* .container{
+    background-color:greenyellow;
+    display:flex;
+    flex-direction:row-reverse;
+    align-items:self-end;
+    w
+    height: 200px;
+}
+.container div{
+    color: white;
+    background-color: black;
+    width:50px;
+    height: 50x;
+    font-size: 20px;
+    text-align: center;
+    margin-top:20px;
+    padding: 20px;
+    margin-left: 20px;
+    
+
+} */ 
+/* .image{
+        background-color:greenyellow;
+    display:flex;
+    /* flex-direction:row-reverse; */
+    /* align-items:self-end;
+    height: 200px;
+} */
+    
+/* .image div{
+        color: white;
+    background-color: black;
+    width:10px;
+    height: 10x;
+    font-size: 20px;
+    text-align: center;
+    margin-top:20px;
+    padding: 20px;
+    margin-left: 20px;
+
+    
+  
+}  */
+
+
+
+
+.container {
+  display: flex;
+  flex-wrap: wrap-reverse;
+  background-color: DodgerBlue;
+}
+.container div {
+  background-color: #f1f1f1;
+  width: 100px;
+  margin: 10px;
+  padding: 10px;
+  text-align: center;  
+  font-size: 30px;
+}
